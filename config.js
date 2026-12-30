@@ -1,6 +1,3 @@
-// HEALTHY - Public browser configuration
-// Never put secret keys in this file.
-
 window.HEALTHY_CONFIG = Object.freeze({
   SUPABASE_URL: 'YOUR_SUPABASE_PROJECT_URL',
 
